@@ -1,0 +1,6 @@
+@if (sports(); as list) {
+  @for (sport of list; track sport.id) {
+    <fa-icon [icon]="sportIcon(sport.id)"></fa-icon>
+    <div>{{ sport.name }}</div>
+  }
+}
